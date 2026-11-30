@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hookly — Privacy Policy &amp; Terms | Política de Privacidad y Términos</title>
+  <style>
+    :root {
+      --bg: #fdf8f3;
+      --card: #ffffff;
+      --text: #241a12;
+      --muted: #5e544c;
+      --accent: #d46224;
+      --teal: #0f766e;
+      --border: #e6dacd;
+      --notice-bg: #fff7ed;
+      --notice-border: #fdba74;
+      --btn-active-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12100e;
+        --card: #1c1815;
+        --text: #f5efe8;
+        --muted: #b5aba1;
+        --accent: #f59e0b;
+        --teal: #2dd4bf;
+        --border: #332c26;
+        --notice-bg: #261b12;
+        --notice-border: #9a3412;
+        --btn-active-text: #12100e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 64px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .topbar a { color: var(--teal); text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .lang-switch { display: inline-flex; gap: 8px; }
+    .lang-btn {
+      border: 1px solid var(--teal);
+      background: transparent;
+      color: var(--teal);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .lang-btn.active {
+      background: var(--teal);
+      color: var(--btn-active-text);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.2rem;
+      color: var(--teal);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    p, li { color: var(--text); margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 0 0 14px; }
+    .notice {
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+    [hidden] { display: none !important; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+    footer a { color: var(--teal); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a href="/">&larr; ArMar Labs</a>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button id="btn-es" class="lang-btn active" type="button" onclick="setLang('es')">Español</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <!-- ESPAÑOL -->
+      <section id="content-es" lang="es">
+        <h1>Política de Privacidad y Términos de Uso — Hookly</h1>
+        <p class="meta"><strong>Responsable / Desarrollador:</strong> ArMar Labs &middot; <strong>Ámbito:</strong> España / Unión Europea &middot; <strong>Contacto:</strong> <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a> &middot; <strong>Última actualización:</strong> 30 de noviembre de 2026 (v1.0)</p>
+
+        <div class="notice">
+          <strong>Enfoque local y sin nube propia:</strong> Hookly está diseñada para funcionar de forma offline. Tus proyectos, contadores, patrones, notas, fotografías, inventario de materiales y presupuestos se almacenan localmente en tu dispositivo (base de datos SQLite/Room y preferencias privadas), sin que ArMar Labs opere servidores propios para alojar tu contenido privado ni exija crear cuenta.
+        </div>
+
+        <h2>1. Información que se trata</h2>
+        <ul>
+          <li><strong>Datos creados o introducidos por ti:</strong> proyectos de crochet, amigurumi y tejido, contadores de vueltas y puntos, patrones, gráficos, fotografías o archivos que importes/exportes, perfil de taller, inventario de ovillos/materiales y cotizaciones. Permanecen en tu dispositivo salvo que tú decidas exportarlos o compartirlos.</li>
+          <li><strong>Cero telemetría oculta:</strong> en esta versión la app no recopila cuentas, ubicación ni analíticas propias en servidores de ArMar Labs, ni vende datos a terceros (cumplimiento por diseño con RGPD UE, UK GDPR, CCPA/CPRA y LGPD).</li>
+          <li><strong>Compras y licencias (Google Play):</strong> si adquieres funciones de pago o suscripciones a través de Google Play Billing, el cobro es gestionado directamente por Google Play; ArMar Labs no recibe ni almacena tus datos bancarios.</li>
+          <li><strong>Comunicaciones de soporte:</strong> si escribes a <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>, usaremos tu correo y mensaje únicamente para atender tu consulta.</li>
+        </ul>
+
+        <h2>2. Permisos del dispositivo Android</h2>
+        <p>Hookly solicita únicamente los permisos estrictamente necesarios para las funciones que utilices:</p>
+        <ul>
+          <li><strong>Archivos y fotografías (selector nativo de Android y FileProvider):</strong> Hookly no escanea tu galería ni tus carpetas; solo accede a los archivos, PDFs o imágenes concretos que tú seleccionas manualmente para importar, exportar o compartir.</li>
+          <li><strong>Superposición, servicio en primer plano y notificaciones (<code>SYSTEM_ALERT_WINDOW</code>, <code>FOREGROUND_SERVICE</code>, <code>POST_NOTIFICATIONS</code>):</strong> utilizados exclusivamente cuando activas la burbuja flotante sobre tutoriales o los avisos locales del cronómetro.</li>
+          <li><strong>Red / Internet (<code>INTERNET</code>):</strong> no se realizan conexiones ocultas en segundo plano. Se utiliza únicamente cuando introduces manualmente una URL en el importador web (conexión directa desde tu móvil a esa página), para verificar compras/licencias en Google Play o al abrir enlaces externos cuando tú lo pulses.</li>
+        </ul>
+
+        <h2>3. Copias de seguridad, control y eliminación</h2>
+        <p>Al almacenarse tu información localmente, mantienes control directo sobre ella en todo momento:</p>
+        <ul>
+          <li>Puedes editar o eliminar registros individuales y generar o restaurar copias de seguridad locales en formato <code>.json</code> desde Ajustes.</li>
+          <li>Puedes borrar todos los datos locales desde Android (<em>Ajustes &rarr; Aplicaciones &rarr; Hookly &rarr; Almacenamiento &rarr; Borrar datos</em>) o desinstalar la aplicación.</li>
+          <li>Si tienes activado <strong>Android Auto Backup</strong> en tu dispositivo, el propio sistema Android puede guardar una copia cifrada de los datos de la app en tu cuenta privada de Google.</li>
+          <li>Si deseas eliminar correos de soporte enviados a <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>, puedes solicitarlo escribiendo a esa misma dirección.</li>
+        </ul>
+
+        <h2>4. Privacidad de menores (COPPA / RGPD)</h2>
+        <p>Hookly no está dirigida a menores de 13 años (ni menores de 16 años en el Espacio Económico Europeo sin consentimiento parental) y no recopila deliberadamente datos personales de menores. Para cualquier consulta, escribe a <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>.</p>
+
+        <h2>5. Términos de uso, propiedad intelectual y responsabilidad</h2>
+        <ul>
+          <li><strong>Propiedad intelectual y prohibición de reventa:</strong> conservas el 100 % de los derechos sobre tus diseños originales y notas. Queda prohibido usar Hookly (PDF, texto, tarjetas sociales o archivos <code>.hookly.json</code>) para eliminar créditos de autoría, atribuirse patrones ajenos o redistribuir/vender patrones, gráficos o tutoriales de terceros sin permiso expreso de su titular.</li>
+          <li><strong>Patrón escrito vs. pieza física terminada:</strong> poder vender piezas tejidas a mano a partir de un patrón ajeno depende exclusivamente de la licencia fijada por su autor original; Hookly no concede derechos comerciales sobre obras de terceros.</li>
+          <li><strong>Reclamaciones de derechos de autor (DMCA / Directiva UE):</strong> al operar offline, ArMar Labs no puede acceder ni borrar archivos en dispositivos privados; para reportar incidencias vinculadas a nuestra marca o canales oficiales, contacta con <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>.</li>
+          <li><strong>Cálculos y cotizaciones:</strong> las calculadoras de tiempo, materiales y precios son herramientas orientativas de apoyo y no constituyen asesoramiento fiscal ni contable.</li>
+          <li><strong>Disponibilidad, cambios y ley aplicable:</strong> la app se ofrece &laquo;tal cual&raquo; (&laquo;as is&raquo;). ArMar Labs podrá actualizar funciones o esta política (por ejemplo, si se incorporan anuncios o servicios opcionales con su consentimiento correspondiente), reflejando la nueva fecha arriba. Se rige por la legislación de España / Unión Europea, sin perjuicio de las normas imperativas de consumo de tu país.</li>
+        </ul>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="content-en" lang="en" hidden>
+        <h1>Privacy Policy &amp; Terms of Use — Hookly</h1>
+        <p class="meta"><strong>Developer / Controller:</strong> ArMar Labs &middot; <strong>Jurisdiction:</strong> Spain / European Union &middot; <strong>Contact:</strong> <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a> &middot; <strong>Last updated:</strong> November 30, 2026 (v1.0)</p>
+
+        <div class="notice">
+          <strong>Local-first, no proprietary cloud:</strong> Hookly is designed to work offline. Your projects, row/stitch counters, patterns, notes, photos, yarn/supply inventory, and pricing quotes are stored locally on your device (SQLite/Room database and private preferences). ArMar Labs does not operate proprietary servers to host your private data and requires no account.
+        </div>
+
+        <h2>1. Information Handled</h2>
+        <ul>
+          <li><strong>User-created content:</strong> crochet, amigurumi, and fiber craft projects, row and stitch counters, patterns, charts, imported/exported files and photos, workshop profile, supply inventory, and pricing quotes. This data stays on your device unless you choose to export or share it.</li>
+          <li><strong>Zero hidden telemetry:</strong> this release collects no user accounts, location, or custom server analytics and never sells user data (aligned by design with EU GDPR, UK GDPR, CCPA/CPRA, and LGPD).</li>
+          <li><strong>Purchases &amp; licensing (Google Play):</strong> if you purchase paid features or subscriptions via Google Play Billing, payment processing is handled directly by Google Play; ArMar Labs does not receive or store your payment card details.</li>
+          <li><strong>Support inquiries:</strong> if you email <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>, your email address and message are used solely to reply and assist with your request.</li>
+        </ul>
+
+        <h2>2. Android Device Permissions</h2>
+        <p>Hookly requests only the permissions required by the features you actively use:</p>
+        <ul>
+          <li><strong>Files &amp; photos (Android native picker &amp; FileProvider):</strong> Hookly does not scan your gallery or storage; it only reads the specific files, PDFs, or images you manually pick to import, export, or share.</li>
+          <li><strong>Overlay, foreground service &amp; notifications (<code>SYSTEM_ALERT_WINDOW</code>, <code>FOREGROUND_SERVICE</code>, <code>POST_NOTIFICATIONS</code>):</strong> used strictly when you enable the floating round counter over tutorials or local timer notifications.</li>
+          <li><strong>Network / Internet (<code>INTERNET</code>):</strong> no hidden background connections are made. Internet access is used only when you manually enter a public URL in the Web Pattern Importer (direct request from your device), for Google Play purchase/license checks, or when you tap external links.</li>
+        </ul>
+
+        <h2>3. Backups, Data Control &amp; Deletion</h2>
+        <p>Because your data is stored locally on your device, you control it directly:</p>
+        <ul>
+          <li>You can edit or delete individual items and create or restore local <code>.json</code> backups anytime in Settings.</li>
+          <li>You can erase all local app data via Android settings (<em>Settings &rarr; Apps &rarr; Hookly &rarr; Storage &rarr; Clear data</em>) or uninstall the app.</li>
+          <li>If <strong>Android Auto Backup</strong> is enabled on your phone, Android may securely back up app data to your private encrypted Google account.</li>
+          <li>To request deletion of support emails sent to <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>, send a message to that same address.</li>
+        </ul>
+
+        <h2>4. Children&rsquo;s Privacy (COPPA / GDPR)</h2>
+        <p>Hookly is not directed to children under 13 (or under 16 in the European Economic Area without parental consent) and does not knowingly collect personal data from minors. Questions may be sent to <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>.</p>
+
+        <h2>5. Terms of Use, Intellectual Property &amp; Disclaimer</h2>
+        <ul>
+          <li><strong>Intellectual property &amp; anti-resale rules:</strong> you retain full ownership of your original designs and notes. You must not use Hookly (PDF/text export, social cards, or <code>.hookly.json</code> packages) to strip author credits, misattribute third-party patterns, or redistribute/sell written patterns, charts, or tutorials owned by third parties without express permission.</li>
+          <li><strong>Written pattern vs. finished physical item:</strong> whether you may sell handmade items crafted from someone else&rsquo;s pattern depends strictly on that creator&rsquo;s license terms; Hookly never grants commercial rights over third-party works.</li>
+          <li><strong>Copyright notices (DMCA / EU Directive):</strong> because Hookly stores data locally offline, ArMar Labs cannot inspect or remove files on private devices. To report misuse involving our brand or official channels, contact <a href="mailto:soporte@armarlabs.com" style="color:var(--teal);">soporte@armarlabs.com</a>.</li>
+          <li><strong>Pricing &amp; estimation tools:</strong> time, yarn, and pricing calculators are estimation aids only and do not constitute tax, accounting, or legal advice.</li>
+          <li><strong>&ldquo;As is&rdquo; basis, updates &amp; governing law:</strong> the app is provided &ldquo;as is&rdquo;. ArMar Labs may update features or revise this page (for example, if ads or optional services with appropriate consent are added in future releases), updating the date above. Governed by the laws of Spain / European Union, without limiting mandatory consumer protection laws in your country.</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      ArMar Labs &middot; <a href="https://armarlabs.com">armarlabs.com</a> &middot; <a href="mailto:soporte@armarlabs.com">soporte@armarlabs.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const es = document.getElementById('content-es');
+      const en = document.getElementById('content-en');
+      const btnEs = document.getElementById('btn-es');
+      const btnEn = document.getElementById('btn-en');
+      const isEn = lang === 'en';
+      es.hidden = isEn;
+      en.hidden = !isEn;
+      btnEn.classList.toggle('active', isEn);
+      btnEs.classList.toggle('active', !isEn);
+      document.documentElement.lang = isEn ? 'en' : 'es';
+    }
+
+    (function initLang() {
+      const param = new URLSearchParams(window.location.search).get('lang');
+      if (param === 'en' || (!param && navigator.language && navigator.language.toLowerCase().startsWith('en'))) {
+        setLang('en');
+      } else {
+        setLang('es');
+      }
+    })();
+  </script>
+</body>
+</html>
