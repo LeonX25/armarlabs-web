@@ -13,6 +13,7 @@
       --accent: #d46224;
       --teal: #0f766e;
       --border: #e6dacd;
+      --btn-primary-text: #ffffff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -23,6 +24,7 @@
         --accent: #f59e0b;
         --teal: #2dd4bf;
         --border: #332c26;
+        --btn-primary-text: #12100e;
       }
     }
     * { box-sizing: border-box; }
@@ -75,7 +77,7 @@
     .btn.primary {
       background: var(--accent);
       border-color: var(--accent);
-      color: #ffffff;
+      color: var(--btn-primary-text);
     }
     footer {
       text-align: center;
@@ -97,10 +99,11 @@
     <main>
       <article class="card">
         <span class="badge">Release Candidate · Android</span>
-        <h2>Hookly</h2>
-        <p>Cuaderno técnico offline para crochet y amigurumi con contadores, burbuja flotante, gestión de patrones, inventario de ovillos y cotizador.</p>
+        <h2>Hookly: tejidos y patrones</h2>
+        <p>Cuaderno técnico offline para crochet, amigurumi y tejido con contadores, burbuja flotante, gestión de patrones, inventario de ovillos y cotizador.</p>
         <div class="links">
           <a class="btn primary" href="/hookly/privacy.html">Política de Privacidad y Términos</a>
+          <a class="btn" href="/hookly/privacy.html?lang=en">Privacy Policy &amp; Terms (EN)</a>
         </div>
       </article>
     </main>
